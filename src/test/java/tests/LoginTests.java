@@ -5,6 +5,7 @@ import TestComponents.BaseTest;
 import TestComponents.Retry;
 import org.openqa.selenium.devtools.v146.page.Page;
 import org.testng.Assert;
+import org.testng.annotations.BeforeClass;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
@@ -13,6 +14,12 @@ import java.util.HashMap;
 import java.util.List;
 
 public class LoginTests extends BaseTest {
+    @BeforeClass
+    public void setTestRequirements() {
+        // Safe for parallel execution! Only affects this specific thread execution.
+        setRequiresLoginScreen(true);
+    }
+
     @Test(groups = {"Regression"},retryAnalyzer = Retry.class)
     public void LoginWithValidCredentials() throws IOException {
         pageManager.getLoginPage().login("355015","Zxc@123456");

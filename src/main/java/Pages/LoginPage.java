@@ -29,7 +29,7 @@ public class LoginPage extends AbstractComponent {
 
 
     public void goTo() {
-        driver.get("https://pharmacyapp-qa.ibnsina-pharma.com/");
+        driver.get("https://pharmacyapp-qa.ibnsina-pharma.com");
     }
 
     public void login(String email, String password){

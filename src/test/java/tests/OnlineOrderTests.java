@@ -4,6 +4,7 @@ import AbstractComponents.DataUtils;
 import TestComponents.BaseTest;
 import models.Item;
 import org.testng.Assert;
+import org.testng.annotations.BeforeClass;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
@@ -13,16 +14,23 @@ import java.util.List;
 
 
 public class OnlineOrderTests extends BaseTest {
+
+    @BeforeClass
+    public void setTestRequirements() {
+        // Safe for parallel execution! Only affects this specific thread execution.
+        setRequiresLoginScreen(false);
+    }
     @Test(dataProvider = "getOrderProcessingData")
-    public void orderProcessingTest(HashMap<String,String>input){
+    public void orderProcessingTest(HashMap<String,String>input) throws InterruptedException {
         Item[] items= DataUtils.convertToModelArray(input.get("items"),Item.class,Item::new);
 
-        pageManager.getLoginPage().login(input.get("pharmacyCode"),input.get("password"));
+        pageManager.getLoginPage().goTo();
         pageManager.getHomePage().openNewOrderPage();
 //        pageManager.getNewOrderPage().addSearchedItem("BRUFEN 100MG 150ML SUSP");
         pageManager.getNewOrderPage().addItems(items);
         pageManager.getNewOrderPage().finishOrder(input.get("action"));
         Assert.assertTrue(pageManager.getOrderProcessingPage().isOrderProcessedSuccessfully(input.get("expectedMessage")));
+
     }
 
     @Test(dataProvider = "getData")

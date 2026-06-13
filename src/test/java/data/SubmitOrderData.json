@@ -1,0 +1,40 @@
+[
+  {
+    "pharmacyCode": "355015",
+    "password": "Zxc@123456",
+    "items": {
+      "BRUFEN 100MG 150ML SUSP": "5",
+      "CATAFLAM 25MG 20 TAB": "2",
+      "CATAFLAM 75MG 3ML 6 AMP": "2",
+      "BRUFEN FLU SYP": "2",
+      "RESVAGIL VAG GEL 30ML": "1",
+      "REAGILA 6 MG 28 CAP": "3",
+      "REAGILA 4.5 MG 28 CAP": "2",
+      "REAGILA 3 MG 28 CAP": "2",
+      "REAGILA 1.5 MG 28 CAP": "3",
+      "PANADOL JOINT 24TAB": "1",
+      "PANADOL EXTRA 24 TAB": "1"
+    },
+    "action": "submit",
+    "expectedMessage": "تم استقبال طلبيتك وسيتم تحضيره في أقرب وقت"
+  },{
+  "pharmacyCode": "355015",
+  "password": "Zxc@123456",
+  "items": {
+    "BRUFEN 100MG 150ML SUSP": "5",
+    "CATAFLAM 25MG 20 TAB": "2",
+    "CATAFLAM 75MG 3ML 6 AMP": "2",
+    "BRUFEN FLU SYP": "2",
+    "RESVAGIL VAG GEL 30ML": "1",
+    "REAGILA 6 MG 28 CAP": "3",
+    "REAGILA 4.5 MG 28 CAP": "2",
+    "REAGILA 3 MG 28 CAP": "2",
+    "REAGILA 1.5 MG 28 CAP": "3",
+    "PANADOL JOINT 24TAB": "1",
+    "PANADOL EXTRA 24 TAB": "1"
+  },
+  "action": "save",
+  "expectedMessage": "تم حفظ طلبيتك لإعادة استخدامها أو تعديلها مرة أخرى"
+
+}
+]

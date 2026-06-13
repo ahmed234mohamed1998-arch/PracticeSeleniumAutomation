@@ -1,0 +1,23 @@
+[
+  {
+    "scenario": "locked user",
+    "pharmacyCode": "355220",
+    "password": "Zxc@123456",
+    "message": "UserIsLocked"
+  },{
+  "scenario": "InvalidPassword",
+  "pharmacyCode": "355554",
+  "password": "Zxc@1234568",
+  "message": "InvalidPassword"
+  },{
+  "scenario": "wrong pharmacy code",
+  "pharmacyCode": "355554l",
+  "password": "Zxc@1234568",
+  "message": "CouldntRetrieveUserData a"
+  },{
+  "scenario": "admin loggin in the APP",
+  "pharmacyCode": "supperadmin",
+  "password": "Zxc@1234568",
+  "message": "كود الصيدلية غير صحيح"
+  }
+]
